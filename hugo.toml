@@ -1,0 +1,65 @@
+baseURL = 'https://meowody.com/'
+theme = 'meowody-home'
+defaultContentLanguage = "en"
+
+[params.avatar]
+  [params.avatar.home]
+    assetPath = "img/meowody.png"
+
+[params.social]
+    github = "https://github.com/baizeyv"
+    gitlab = "https://gitlab.com/baizeyv"
+    twitter = "_baizeyv"
+    email = "baizeyv@gmail.com"
+
+[params]
+  [params.beian]
+    location = "京"
+    icp = "2026012168"
+    publicSecurity = "11010802047850"
+
+[languages.en]
+  languageCode = "en-US"
+  languageName = "English"
+  languageDirection = "ltr"
+  weight = 1
+  title = "meowody"
+
+  # Override root params when needed. Omit keys to use root defaults.
+  [languages.en.params]
+    description = "My blog about technology ... well, everything"
+    author = "baizeyv"
+    heroTitleLine1 = "meowody blog"
+    heroTitleLine2 = "TO EVERYTHING"
+    custom404Message = "Sorry, the page you are looking for could not be found."
+    # Footer text (optional)
+    footerText = "Sincerity for sincerity, strength for a voice"
+
+  [[languages.en.menus.main]]
+    name = "Blog"
+    url = "/blog"
+    weight = 10
+
+[languages.zh]
+  languageCode = "zh-CN"
+  languageName = "Chinese"
+  languageDirection = "ltr"
+  weight = 2
+  title = "喵喵麦乐迪"
+
+  # Override root params when needed. Omit keys to use root defaults.
+  [languages.zh.params]
+    description = "我的博客 ... 关于所有"
+    author = "白泽宇"
+    heroTitleLine1 = "喵喵麦乐迪博客"
+    heroTitleLine2 = "TO EVERYTHING"
+    custom404Message = "对不起, 页面走丢了..."
+    # Footer text (optional)
+    footerText = "真心换真心,力量换声音"
+
+  [[languages.zh.menus.main]]
+    name = "博客"
+    url = "/blog"
+    weight = 10
+
+

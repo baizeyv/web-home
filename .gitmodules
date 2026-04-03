@@ -1,0 +1,3 @@
+[submodule "themes/meowody-home"]
+	path = themes/meowody-home
+	url = https://github.com/baizeyv/hugo-meowody-home-theme.git
