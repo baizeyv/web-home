@@ -3,7 +3,7 @@ name: Deploy Hugo via Native SCP
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   deploy:
